@@ -2,7 +2,7 @@
 
 # Slackware script for installing Qt libraries
 
-# Copyright 2024-2025 Antonio Leal, Porto Salvo, Oeiras, Portugal
+# Copyright 2024-2026 Antonio Leal, Porto Salvo, Oeiras, Portugal
 # All rights reserved.
 #
 # Redistribution and use of this script, with or without modification, is
@@ -32,8 +32,8 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
 cd $SCRIPT_DIR
 
 QT_PATH=/opt/Qt
-INSTALLER=qt-online-installer-linux-x64-4.10.0.run
-WGETFOLDER=4.10
+INSTALLER=qt-online-installer-linux-x64-4.11.0.run
+WGETFOLDER=4.11
 
 # Check if online installer is available, download it if not
 if ! [ -f $INSTALLER ]; then
