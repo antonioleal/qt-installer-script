@@ -32,7 +32,7 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
 cd $SCRIPT_DIR
 
 QT_PATH=/opt/Qt
-INSTALLER=qt-online-installer-linux-x64-4.11.0.run
+INSTALLER=qt-online-installer-linux-x64-4.11.1.run
 WGETFOLDER=4.11
 
 # Check if online installer is available, download it if not
